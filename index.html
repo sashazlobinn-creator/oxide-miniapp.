@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111318">
+<title>Oxide Mini App</title>
+<style>
+:root{color-scheme:dark;--bg:#111318;--panel:#1b1f27;--muted:#9aa3b2;--red:#e34a32;--line:#303744}
+*{box-sizing:border-box}body{margin:0;padding:18px 16px 32px;background:var(--bg);color:#f4f5f7;font:15px system-ui,sans-serif}
+header{padding:20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,#292d36,#171a20)}
+.brand{font-size:11px;letter-spacing:2px;color:#ff795f;font-weight:800}.hero{font-size:26px;font-weight:900;margin:9px 0}.muted{color:var(--muted);line-height:1.5}
+.panel{margin-top:16px;padding:16px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}
+h2{font-size:17px;margin:0 0 10px}.item{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.emoji{font-size:25px;width:34px;text-align:center}.item b{display:block}.item small{color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+<header>
+<div class="brand">OXIDE: SURVIVAL ISLAND</div>
+<div class="hero">🏝️ Oxide Mini App</div>
+<div class="muted">Компактный помощник для игроков: каталог игровых построек и полезные инструменты сообщества.</div>
+</header>
+<section class="panel">
+<h2>Каталог построек</h2>
+<div class="item"><span class="emoji">🏚️</span><div><b>Стены</b><small>Дерево, камень, металл и МВК</small></div></div>
+<div class="item"><span class="emoji">🔲</span><div><b>Сетка-рабица</b><small>Стены и двери</small></div></div>
+<div class="item"><span class="emoji">🚪</span><div><b>Двери</b><small>Одиночные, двойные и гаражные</small></div></div>
+<div class="item"><span class="emoji">⬛</span><div><b>Люки</b><small>Металлические и МВК</small></div></div>
+<div class="item"><span class="emoji">🧱</span><div><b>Заборы</b><small>Деревянные и каменные</small></div></div>
+</section>
+<section class="panel">
+<h2>Статистика проекта</h2>
+<div class="muted">Общий счётчик активности появится после подключения Mini App к серверу бота. Пока данные не подключены.</div>
+</section>
+<p class="note">Это стартовая версия интерфейса. Она пока не подключена к Telegram-боту и не сохраняет общую статистику.</p>
+</body>
+</html>
